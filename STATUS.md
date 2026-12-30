@@ -1,6 +1,6 @@
 # Ramanujan–Selberg audit status
 
-All 30 [implementation files](breakdown/DEPENDENCIES.md) now include an explicit mathematical formulation. The calculations distinguish deductions made here from results taken as inputs. The validation findings remain in the [discrepancy register](DESCREPANCIES.md).
+All 30 [implementation files](breakdown/DEPENDENCIES.md) now include an explicit mathematical formulation. The calculations distinguish deductions made here from results taken as inputs. All 30 companion records were rechecked from the leaves up and now include mathematical checks. The [discrepancy register](DESCREPANCIES.md) retains one confirmed scope difference and tracks the remaining open inputs.
 
 **Current status** — The reference inventory and bottom-up Markdown breakdown are complete at the source level. All six Lean branches are mapped, and all 24 planned parts and six supporting parts have a mathematical reconstruction and a companion discrepancy record. Independent validation of the full mathematical proof remains open.
 
@@ -25,7 +25,7 @@ All 30 [implementation files](breakdown/DEPENDENCIES.md) now include an explicit
 
 ## Confirmed discrepancy
 
-**SEL-LEVEL-01** · G’s rational comparison requires equivariance under `Gamma0 N` with a Dirichlet character. The published conjecture includes arbitrary principal-level Maass cusp forms. A counterexample establishes that those domains differ. The separate rank-two lift for D supplies the principal-level conclusion. [Original discrepancy record](breakdown/Parts/Selberg/congruence_subgroup_invariance/descrepancies.md) · [Checked lift](breakdown/Parts/Selberg/classical_maass_forms/implementation.md)
+**SEL-LEVEL-01** · G’s rational comparison requires equivariance under `Gamma0 N` with a Dirichlet character. The published conjecture includes arbitrary principal-level Maass cusp forms. A counterexample establishes that those domains differ. The [level-change calculation](breakdown/Parts/Selberg/principal_congruence_levels/descrepancies.md#mathematical-check) shows that every such eigenvalue occurs at character level $N^2$. The separate rank-two lift for D supplies the principal-level conclusion. [Original discrepancy record](breakdown/Parts/Selberg/congruence_subgroup_invariance/descrepancies.md) · [Checked lift](breakdown/Parts/Selberg/classical_maass_forms/implementation.md)
 
 ## Verification scope
 
