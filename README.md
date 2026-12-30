@@ -22,3 +22,6 @@ The breakdown checks the source and its mathematical interpretation. The princip
 ## AI assistance
 
 The construction of this audit, including the source tracing, mathematical reconstructions and documentation, was done with the help of AI.
+
+### note
+it looks like github have a little problem with parsing math formulaes, i am using "Markdown Preview Enhanced" extension in vs code by the way, if anyone needs it.
