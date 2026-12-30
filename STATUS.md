@@ -1,5 +1,7 @@
 # Ramanujan–Selberg audit status
 
+All 30 [implementation files](breakdown/DEPENDENCIES.md) now include an explicit mathematical formulation. The calculations distinguish deductions made here from results taken as inputs. The validation findings remain in the [discrepancy register](DESCREPANCIES.md).
+
 **Current status** — The reference inventory and bottom-up Markdown breakdown are complete at the source level. All six Lean branches are mapped, and all 24 planned parts and six supporting parts have a mathematical reconstruction and a companion discrepancy record. Independent validation of the full mathematical proof remains open.
 
 | Artifact | What it contains |

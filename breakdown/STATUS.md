@@ -1,5 +1,7 @@
 # Breakdown progress
 
+All 30 parts include a **Mathematical formulation** section. The six leaves were written first, followed by their dependents in [prerequisite order](DEPENDENCIES.md). “Written” refers to the exposition. The argument validation column records how far each proof has been checked.
+
 | Part and files | Branch and source | Reconstruction | Statement alignment | Argument validation | Effect on the next layer |
 | --- | --- | --- | --- | --- | --- |
 | Local compactness of the base fields · [Implementation](Parts/LocalTheory/local_compactness_of_base_fields/implementation.md) · [Discrepancy record](Parts/LocalTheory/local_compactness_of_base_fields/descrepancies.md) | E, L06 · [Lean instance](https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/GaussianModel/ArthurParameters/Arithmetic/Completion.lean#L13-L17) | Written | Supported for the finite completions, ℝ and ℂ | Source and mathematical argument checked | No discrepancy to carry to the matrix-space part. |
