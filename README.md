@@ -1,4 +1,7 @@
 # Ramanujan–Selberg proof audit
+## Note
+I am not a math expert, this repo needs good eyes to review the reconstruction. This is just an attempt to reconstruct the proof from lean and uses excessive ai.
+------
 
 This project reconstructs the Lean theorem `Results.ramanujan_selberg` in standard mathematical language and compares its six clauses with the published Ramanujan and Selberg statements. The audit uses the [pinned Lean source](https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Results/Main.lean#L127-L130).
 
